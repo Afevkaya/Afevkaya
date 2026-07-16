@@ -1,16 +1,39 @@
-## Hi there 👋
+👋 Hi, I'm Ahmet Faruk Evkaya
 
-<!--
-**Afevkaya/Afevkaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Software Engineer
+focused on .NET technologies.
 
-Here are some ideas to get you started:
+------------------------------------
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Tech Stack
+
+ASP.NET Core
+C#
+PostgreSQL
+RabbitMQ
+Redis
+Docker
+
+------------------------------------
+
+📚 Currently Learning
+
+Dapper
+CQRS
+MediatR
+
+------------------------------------
+
+📝 Technical Articles
+
+Medium
+
+------------------------------------
+
+📫 Contact
+
+LinkedIn
+
+GitHub
+
+Medium
